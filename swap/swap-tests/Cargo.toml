@@ -1,0 +1,23 @@
+[package]
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+name = "swap-tests"
+publish.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+borsh = { workspace = true }
+client-sdk = { workspace = true }
+client-sdk-macros = { workspace = true }
+serde = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+gen-test-tools = { workspace = true }
+rstest = { workspace = true }
+tokio = { workspace = true }

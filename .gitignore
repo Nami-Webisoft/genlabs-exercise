@@ -1,0 +1,9 @@
+target/
+.claude/
+.idea/
+.devcontainer/
+.cargo/
+.vscode/
+*artifacts/
+*.lock
+*.md
